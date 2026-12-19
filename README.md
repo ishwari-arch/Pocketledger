@@ -14,7 +14,7 @@
 - **Rule-based local assistant** — the floating **Pocket AI** widget computes replies directly from your ledger data (no external LLM calls are made).
 
 ---
-
+live link : https://pocketledger-3909.ai.studio
 ## Key Features
 
 ### 1. Cinematic UI & Motion System
